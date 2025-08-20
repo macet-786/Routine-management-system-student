@@ -1,0 +1,242 @@
+{
+  "btech": {
+    "CSE": {
+      "semesters": {
+        "1": {
+          "routine": [
+            {
+              "day": "Monday",
+              "periods": [
+                "Mathematics-I (MA101)",
+                "Physics-I (PH101)", 
+                "Programming (CS101)",
+                "LUNCH",
+                "Chemistry (CH101)",
+                "English (EN101)",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Tuesday", 
+              "periods": [
+                "Physics-I (PH101)",
+                "Programming (CS101)",
+                "Mathematics-I (MA101)",
+                "LUNCH", 
+                "Chemistry Lab",
+                "Chemistry Lab",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Wednesday",
+              "periods": [
+                "English (EN101)",
+                "Mathematics-I (MA101)",
+                "Physics-I (PH101)",
+                "LUNCH",
+                "Programming Lab",
+                "Programming Lab", 
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Thursday",
+              "periods": [
+                "Chemistry (CH101)",
+                "Programming (CS101)",
+                "English (EN101)",
+                "LUNCH",
+                "Physics Lab",
+                "Physics Lab",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Friday",
+              "periods": [
+                "Mathematics-I (MA101)",
+                "Physics-I (PH101)",
+                "Chemistry (CH101)",
+                "LUNCH",
+                "Engineering Drawing",
+                "Engineering Drawing",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Saturday",
+              "periods": [
+                "Programming (CS101)",
+                "English (EN101)",
+                "Mathematics-I (MA101)",
+                "LUNCH",
+                "Workshop",
+                "Workshop",
+                "Free",
+                "Free"
+              ]
+            }
+          ]
+        },
+        "3": {
+          "routine": [
+            {
+              "day": "Monday",
+              "periods": [
+                "Data Structures (CS301)",
+                "Computer Networks (CS302)",
+                "Database Systems (CS303)",
+                "LUNCH",
+                "Operating Systems (CS304)",
+                "Software Engineering (CS305)",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Tuesday",
+              "periods": [
+                "Operating Systems (CS304)",
+                "Data Structures (CS301)",
+                "Computer Networks (CS302)",
+                "LUNCH",
+                "DS Lab",
+                "DS Lab",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Wednesday",
+              "periods": [
+                "Database Systems (CS303)",
+                "Software Engineering (CS305)",
+                "Data Structures (CS301)",
+                "LUNCH",
+                "DBMS Lab",
+                "DBMS Lab",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Thursday",
+              "periods": [
+                "Computer Networks (CS302)",
+                "Operating Systems (CS304)",
+                "Database Systems (CS303)",
+                "LUNCH",
+                "OS Lab",
+                "OS Lab",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Friday",
+              "periods": [
+                "Software Engineering (CS305)",
+                "Data Structures (CS301)",
+                "Computer Networks (CS302)",
+                "LUNCH",
+                "Network Lab",
+                "Network Lab",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Saturday",
+              "periods": [
+                "Database Systems (CS303)",
+                "Operating Systems (CS304)",
+                "Software Engineering (CS305)",
+                "LUNCH",
+                "Project Work",
+                "Project Work",
+                "Free",
+                "Free"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "IT": {
+      "semesters": {
+        "1": {
+          "routine": [
+            {
+              "day": "Monday",
+              "periods": [
+                "Mathematics-I (MA101)",
+                "Physics-I (PH101)",
+                "Programming (IT101)",
+                "LUNCH",
+                "Chemistry (CH101)",
+                "English (EN101)",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Tuesday",
+              "periods": [
+                "Physics-I (PH101)",
+                "Programming (IT101)",
+                "Mathematics-I (MA101)",
+                "LUNCH",
+                "Chemistry Lab",
+                "Chemistry Lab",
+                "Free",
+                "Free"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "diploma": {
+    "CSE": {
+      "semesters": {
+        "1": {
+          "routine": [
+            {
+              "day": "Monday",
+              "periods": [
+                "Applied Math (MA101)",
+                "Physics (PH101)",
+                "Workshop Practice",
+                "LUNCH",
+                "English (EN101)",
+                "Chemistry (CH101)",
+                "Free",
+                "Free"
+              ]
+            },
+            {
+              "day": "Tuesday",
+              "periods": [
+                "Chemistry (CH101)",
+                "Applied Math (MA101)",
+                "Physics (PH101)",
+                "LUNCH",
+                "Workshop Lab",
+                "Workshop Lab",
+                "Free",
+                "Free"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

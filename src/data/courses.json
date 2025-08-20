@@ -1,0 +1,66 @@
+{
+  "btech": {
+    "name": "B.Tech",
+    "duration": 8,
+    "branches": {
+      "CSE": {
+        "name": "Computer Science & Engineering",
+        "code": "CSE"
+      },
+      "IT": {
+        "name": "Information Technology",
+        "code": "IT"
+      },
+      "ECE": {
+        "name": "Electronics & Communication Engineering",
+        "code": "ECE"
+      },
+      "EEE": {
+        "name": "Electrical & Electronics Engineering",
+        "code": "EEE"
+      },
+      "ME": {
+        "name": "Mechanical Engineering",
+        "code": "ME"
+      },
+      "CE": {
+        "name": "Civil Engineering",
+        "code": "CE"
+      },
+      "AIML": {
+        "name": "AI & Machine Learning",
+        "code": "AIML"
+      },
+      "DS": {
+        "name": "Data Science",
+        "code": "DS"
+      }
+    }
+  },
+  "diploma": {
+    "name": "Diploma",
+    "duration": 6,
+    "branches": {
+      "CSE": {
+        "name": "Computer Science & Engineering",
+        "code": "CSE"
+      },
+      "IT": {
+        "name": "Information Technology",
+        "code": "IT"
+      },
+      "ME": {
+        "name": "Mechanical Engineering",
+        "code": "ME"
+      },
+      "CE": {
+        "name": "Civil Engineering",
+        "code": "CE"
+      },
+      "EEE": {
+        "name": "Electrical & Electronics Engineering",
+        "code": "EEE"
+      }
+    }
+  }
+}
