@@ -9,11 +9,22 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useNavigate, useLocation } from "react-router-dom"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { Notifications } from "@/components/notifications"
-import { useToast } from "@/hooks/use-toast"
+import { useToast } from "@/components/ui/use-toast"
 import macetLogo from "@/assets/macet-logo.png"
 import routinesData from "@/data/routines.json"
 import jsPDF from "jspdf"
 import html2canvas from "html2canvas"
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from "@/components/ui/alert-dialog"
 
 interface RoutineEntry {
   day: string
@@ -27,15 +38,14 @@ interface CourseParams {
   section?: string
 }
 
+// College timing fixed for dummy data: 9:00 AM to 3:00 PM
 const timeSlots = [
   "9:00-10:00",
-  "10:00-11:00", 
+  "10:00-11:00",
   "11:00-12:00",
   "12:00-13:00",
   "13:00-14:00",
-  "14:00-15:00",
-  "15:00-16:00",
-  "16:00-17:00"
+  "14:00-15:00"
 ]
 
 const days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
@@ -93,33 +103,107 @@ export default function RoutinePage() {
 
   const exportToPDF = async () => {
     try {
-      const element = document.getElementById("routine-table")
-      if (!element) return
-
-      const canvas = await html2canvas(element, {
-        scale: 2,
-        backgroundColor: "#ffffff"
-      })
-      
-      const imgData = canvas.toDataURL("image/png")
-      const pdf = new jsPDF("l", "mm", "a4")
+      // Create a new jsPDF instance in portrait mode for better text layout
+      const pdf = new jsPDF("p", "mm", "a4");
       
       // Add header
-      pdf.setFontSize(18)
-      pdf.text("MAULANA AZAD COLLEGE OF ENGINEERING & TECHNOLOGY", 20, 20)
-      pdf.setFontSize(14)
-      pdf.text(`${params?.course?.toUpperCase()} - ${params?.branch} - Semester ${params?.semester}`, 20, 30)
+      pdf.setFontSize(18);
+      pdf.setTextColor(0, 0, 0);
+      pdf.setFont("helvetica", "bold");
+      pdf.text("MAULANA AZAD COLLEGE OF ENGINEERING & TECHNOLOGY", 105, 20, { align: "center" });
+      
+      pdf.setFontSize(14);
+      pdf.setFont("helvetica", "normal");
+      pdf.text(`${params?.course?.toUpperCase()} - ${params?.branch} - Semester ${params?.semester}`, 105, 30, { align: "center" });
+      
       if (params?.section) {
-        pdf.text(`Section: ${params.section}`, 20, 35)
+        pdf.text(`Section: ${params.section}`, 105, 37, { align: "center" });
       }
       
-      // Add routine table
-      const imgWidth = 250
-      const imgHeight = (canvas.height * imgWidth) / canvas.width
-      pdf.addImage(imgData, "PNG", 20, 45, imgWidth, imgHeight)
+      // Add title
+      pdf.setFontSize(16);
+      pdf.setFont("helvetica", "bold");
+      pdf.text("Class Routine", 105, 47, { align: "center" });
+      
+      // Add table for the complete routine
+      pdf.setFontSize(10);
+      pdf.setFont("helvetica", "normal");
+      
+      // Table configuration
+      const pageWidth = pdf.internal.pageSize.width;
+      const tableStartY = 55;
+      const rowHeight = 12;
+      const dayColumnWidth = 25;
+      const periodColumnWidth = (pageWidth - 20 - dayColumnWidth) / timeSlots.length;
+      
+      // Draw table header
+      pdf.setFillColor(240, 240, 240);
+      pdf.rect(10, tableStartY, dayColumnWidth, rowHeight, 'F');
+      pdf.rect(10 + dayColumnWidth, tableStartY, pageWidth - 20 - dayColumnWidth, rowHeight, 'F');
+      
+      pdf.setFont("helvetica", "bold");
+      pdf.text("Time", 12, tableStartY + 7);
+      
+      let currentX = 12 + dayColumnWidth;
+      timeSlots.forEach((slot, index) => {
+        pdf.text(slot, currentX, tableStartY + 7);
+        currentX += periodColumnWidth;
+      });
+      
+      // Draw table rows
+      pdf.setFont("helvetica", "normal");
+      let currentY = tableStartY + rowHeight;
+      
+      // Filter routine to show all days (not just the selected day)
+      const displayRoutine = routine;
+      
+      displayRoutine.forEach((entry, entryIndex) => {
+        // Draw day cell
+        pdf.setFillColor(245, 245, 245);
+        pdf.rect(10, currentY, dayColumnWidth, rowHeight, 'F');
+        pdf.setFont("helvetica", "bold");
+        pdf.text(entry.day, 12, currentY + 7);
+        
+        // Draw period cells
+        pdf.setFont("helvetica", "normal");
+        currentX = 12 + dayColumnWidth;
+        
+        entry.periods.forEach((period, periodIndex) => {
+          // Add cell border
+          pdf.rect(10 + dayColumnWidth + (periodIndex * periodColumnWidth), currentY, periodColumnWidth, rowHeight);
+          
+          // Add text with wrapping
+          const textLines = pdf.splitTextToSize(period, periodColumnWidth - 4);
+          let lineY = currentY + 6;
+          
+          textLines.forEach((line: string) => {
+            if (lineY <= currentY + rowHeight - 2) {
+              pdf.text(line, 10 + dayColumnWidth + (periodIndex * periodColumnWidth) + 2, lineY);
+              lineY += 4;
+            }
+          });
+          
+          currentX += periodColumnWidth;
+        });
+        
+        currentY += rowHeight;
+        
+        // Add a new page if needed
+        if (currentY > pdf.internal.pageSize.height - 30 && entryIndex < displayRoutine.length - 1) {
+          pdf.addPage();
+          currentY = 20;
+        }
+      });
       
       // Add footer
-      pdf.setFontSize(10)
+      const finalY = currentY + 10;
+      if (finalY > pdf.internal.pageSize.height - 20) {
+        pdf.addPage();
+      }
+      
+      const footerY = pdf.internal.pageSize.height - 15;
+      pdf.setFontSize(8);
+      pdf.setTextColor(100, 100, 100);
       pdf.text(`Generated on: ${new Date().toLocaleDateString("en-IN", {
         timeZone: "Asia/Kolkata",
         year: "numeric",
@@ -127,20 +211,22 @@ export default function RoutinePage() {
         day: "numeric",
         hour: "2-digit",
         minute: "2-digit"
-      })} IST`, 20, pdf.internal.pageSize.height - 10)
+      })} IST`, 105, footerY, { align: "center" });
       
-      pdf.save(`MACET_${params?.course}_${params?.branch}_Sem${params?.semester}_Routine.pdf`)
+      // Save the PDF
+      pdf.save(`MACET_${params?.course}_${params?.branch}_Sem${params?.semester}${params?.section ? `_Sec${params?.section}` : ''}_Routine.pdf`);
       
       toast({
         title: "PDF Downloaded",
-        description: "Routine has been exported as PDF successfully."
-      })
+        description: "Complete routine has been exported as PDF successfully."
+      });
     } catch (error) {
+      console.error("PDF export error:", error);
       toast({
         title: "Export failed",
         description: "Unable to generate PDF. Please try again.",
         variant: "destructive"
-      })
+      });
     }
   }
 
@@ -205,12 +291,13 @@ export default function RoutinePage() {
       {/* Header */}
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-md">
         <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-4">
               <Button 
                 variant="ghost" 
                 size="icon"
                 onClick={() => navigate("/")}
+                className="h-8 w-8"
               >
                 <ArrowLeft className="h-4 w-4" />
               </Button>
@@ -223,7 +310,7 @@ export default function RoutinePage() {
               
               <div>
                 <h1 className="font-bold text-primary">MACET</h1>
-                <div className="flex items-center gap-1 text-sm text-muted-foreground">
+                <div className="flex flex-wrap items-center gap-1 text-xs text-muted-foreground">
                   <span>{params.course?.toUpperCase()}</span>
                   <span>•</span>
                   <span>{params.branch}</span>
@@ -239,9 +326,9 @@ export default function RoutinePage() {
               </div>
             </div>
             
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <Select value={selectedDay} onValueChange={setSelectedDay}>
-                <SelectTrigger className="w-[140px]">
+                <SelectTrigger className="w-[120px]">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
@@ -252,13 +339,31 @@ export default function RoutinePage() {
                 </SelectContent>
               </Select>
               
-              <Button variant="outline" size="icon" onClick={shareRoutine}>
+              <Button variant="outline" size="icon" onClick={shareRoutine} className="h-8 w-8">
                 <Share2 className="h-4 w-4" />
               </Button>
               
-              <Button variant="outline" size="icon" onClick={exportToPDF}>
-                <Download className="h-4 w-4" />
-              </Button>
+              <AlertDialog>
+                <AlertDialogTrigger asChild>
+                  <Button variant="outline" size="icon" className="h-8 w-8">
+                    <Download className="h-4 w-4" />
+                  </Button>
+                </AlertDialogTrigger>
+                <AlertDialogContent>
+                  <AlertDialogHeader>
+                    <AlertDialogTitle>
+                      Confirm download?
+                    </AlertDialogTitle>
+                    <AlertDialogDescription>
+                      Do you want to download the routine PDF for {params?.course?.toUpperCase()} {params?.branch} - Semester {params?.semester}{params?.section ? ` - Section ${params.section}` : ""}?
+                    </AlertDialogDescription>
+                  </AlertDialogHeader>
+                  <AlertDialogFooter>
+                    <AlertDialogCancel>Cancel</AlertDialogCancel>
+                    <AlertDialogAction onClick={exportToPDF}>Download</AlertDialogAction>
+                  </AlertDialogFooter>
+                </AlertDialogContent>
+              </AlertDialog>
               
               <Notifications />
               <ThemeToggle />
@@ -291,7 +396,7 @@ export default function RoutinePage() {
             className="space-y-6"
           >
             {/* View Toggle */}
-            <div className="flex items-center justify-between">
+            <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <h1 className="text-2xl font-bold">Class Routine</h1>
                 <p className="text-muted-foreground">
@@ -302,11 +407,11 @@ export default function RoutinePage() {
               
               <Tabs value={viewMode} onValueChange={(value) => setViewMode(value as "grid" | "list")}>
                 <TabsList>
-                  <TabsTrigger value="grid">
+                  <TabsTrigger value="grid" className="flex items-center">
                     <Grid3X3 className="h-4 w-4 mr-2" />
                     Grid
                   </TabsTrigger>
-                  <TabsTrigger value="list">
+                  <TabsTrigger value="list" className="flex items-center">
                     <List className="h-4 w-4 mr-2" />
                     List
                   </TabsTrigger>
@@ -318,16 +423,16 @@ export default function RoutinePage() {
             <div id="routine-table">
               {viewMode === "grid" ? (
                 <Card>
-                  <CardContent className="p-6">
+                  <CardContent className="p-4 md:p-6">
                     <div className="overflow-x-auto">
                       <table className="w-full border-collapse">
                         <thead>
                           <tr>
-                            <th className="border border-border p-3 bg-muted text-left font-semibold">
+                            <th className="border border-border p-2 md:p-3 bg-muted text-left font-semibold text-sm md:text-base">
                               Time
                             </th>
                             {filteredRoutine.map((entry) => (
-                              <th key={entry.day} className="border border-border p-3 bg-muted text-center font-semibold min-w-[140px]">
+                              <th key={entry.day} className="border border-border p-2 md:p-3 bg-muted text-center font-semibold min-w-[100px] md:min-w-[140px]">
                                 {entry.day}
                               </th>
                             ))}
@@ -336,10 +441,10 @@ export default function RoutinePage() {
                         <tbody>
                           {timeSlots.map((time, index) => (
                             <tr key={time}>
-                              <td className="border border-border p-3 bg-muted/50 font-medium">
-                                <div className="flex items-center gap-2">
-                                  <Clock className="h-4 w-4" />
-                                  {time}
+                              <td className="border border-border p-2 md:p-3 bg-muted/50 font-medium text-sm">
+                                <div className="flex items-center gap-1 md:gap-2">
+                                  <Clock className="h-3 w-3 md:h-4 md:w-4" />
+                                  <span className="text-xs md:text-sm">{time}</span>
                                 </div>
                               </td>
                               {filteredRoutine.map((entry) => {
@@ -349,7 +454,7 @@ export default function RoutinePage() {
                                 return (
                                   <td 
                                     key={`${entry.day}-${index}`} 
-                                    className={`border border-border p-3 text-center ${
+                                    className={`border border-border p-2 md:p-3 text-center ${
                                       type === "lunch" ? "bg-orange-50 dark:bg-orange-950" :
                                       type === "lab" ? "bg-blue-50 dark:bg-blue-950" :
                                       type === "free" ? "bg-gray-50 dark:bg-gray-950" :
@@ -357,10 +462,12 @@ export default function RoutinePage() {
                                     }`}
                                   >
                                     <div className="space-y-1">
-                                      <div className="font-medium text-sm">
+                                      <div className="font-medium text-xs md:text-sm">
                                         {subject}
                                       </div>
-                                      {getPeriodBadge(subject)}
+                                      <div className="scale-75 md:scale-100 origin-center">
+                                        {getPeriodBadge(subject)}
+                                      </div>
                                     </div>
                                   </td>
                                 )
@@ -376,14 +483,14 @@ export default function RoutinePage() {
                 <div className="space-y-4">
                   {filteredRoutine.map((entry) => (
                     <Card key={entry.day}>
-                      <CardHeader>
-                        <CardTitle className="flex items-center gap-2">
+                      <CardHeader className="pb-3">
+                        <CardTitle className="flex items-center gap-2 text-lg">
                           <Calendar className="h-5 w-5" />
                           {entry.day}
                         </CardTitle>
                       </CardHeader>
                       <CardContent>
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
                           {entry.periods.map((subject, index) => (
                             <div 
                               key={index}
@@ -399,7 +506,9 @@ export default function RoutinePage() {
                                   {timeSlots[index]}
                                 </div>
                                 <div className="font-medium text-sm">{subject}</div>
-                                {getPeriodBadge(subject)}
+                                <div className="scale-90 origin-center">
+                                  {getPeriodBadge(subject)}
+                                </div>
                               </div>
                             </div>
                           ))}
@@ -413,7 +522,7 @@ export default function RoutinePage() {
 
             {/* Legend */}
             <Card>
-              <CardHeader>
+              <CardHeader className="pb-3">
                 <CardTitle className="text-lg">Legend</CardTitle>
               </CardHeader>
               <CardContent>

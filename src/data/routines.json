@@ -4,202 +4,186 @@
       "semesters": {
         "1": {
           "routine": [
-            {
-              "day": "Monday",
-              "periods": [
-                "Mathematics-I (MA101)",
-                "Physics-I (PH101)", 
-                "Programming (CS101)",
-                "LUNCH",
-                "Chemistry (CH101)",
-                "English (EN101)",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Tuesday", 
-              "periods": [
-                "Physics-I (PH101)",
-                "Programming (CS101)",
-                "Mathematics-I (MA101)",
-                "LUNCH", 
-                "Chemistry Lab",
-                "Chemistry Lab",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Wednesday",
-              "periods": [
-                "English (EN101)",
-                "Mathematics-I (MA101)",
-                "Physics-I (PH101)",
-                "LUNCH",
-                "Programming Lab",
-                "Programming Lab", 
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Thursday",
-              "periods": [
-                "Chemistry (CH101)",
-                "Programming (CS101)",
-                "English (EN101)",
-                "LUNCH",
-                "Physics Lab",
-                "Physics Lab",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Friday",
-              "periods": [
-                "Mathematics-I (MA101)",
-                "Physics-I (PH101)",
-                "Chemistry (CH101)",
-                "LUNCH",
-                "Engineering Drawing",
-                "Engineering Drawing",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Saturday",
-              "periods": [
-                "Programming (CS101)",
-                "English (EN101)",
-                "Mathematics-I (MA101)",
-                "LUNCH",
-                "Workshop",
-                "Workshop",
-                "Free",
-                "Free"
-              ]
-            }
+            { "day": "Monday", "periods": ["Maths - Prof. A. Khan", "Physics - Dr. S. Verma", "Programming - Mr. R. Singh", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+            { "day": "Tuesday", "periods": ["Programming - Mr. R. Singh", "Chemistry - Dr. N. Kumar", "Engineering Graphics - Mr. T. Paul", "LUNCH", "Maths - Prof. A. Khan", "Workshop - Staff"] },
+            { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+            { "day": "Thursday", "periods": ["Chemistry - Dr. N. Kumar", "Maths - Prof. A. Khan", "Programming - Mr. R. Singh", "LUNCH", "Workshop - Staff", "Free"] },
+            { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. N. Kumar", "LUNCH", "Programming - Mr. R. Singh", "Free"] },
+            { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
           ]
         },
-        "3": {
+        "2": { "routine": [] },
+        "3": { "routine": [] },
+        "4": { "routine": [] },
+        "5": {
           "routine": [
-            {
-              "day": "Monday",
-              "periods": [
-                "Data Structures (CS301)",
-                "Computer Networks (CS302)",
-                "Database Systems (CS303)",
-                "LUNCH",
-                "Operating Systems (CS304)",
-                "Software Engineering (CS305)",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Tuesday",
-              "periods": [
-                "Operating Systems (CS304)",
-                "Data Structures (CS301)",
-                "Computer Networks (CS302)",
-                "LUNCH",
-                "DS Lab",
-                "DS Lab",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Wednesday",
-              "periods": [
-                "Database Systems (CS303)",
-                "Software Engineering (CS305)",
-                "Data Structures (CS301)",
-                "LUNCH",
-                "DBMS Lab",
-                "DBMS Lab",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Thursday",
-              "periods": [
-                "Computer Networks (CS302)",
-                "Operating Systems (CS304)",
-                "Database Systems (CS303)",
-                "LUNCH",
-                "OS Lab",
-                "OS Lab",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Friday",
-              "periods": [
-                "Software Engineering (CS305)",
-                "Data Structures (CS301)",
-                "Computer Networks (CS302)",
-                "LUNCH",
-                "Network Lab",
-                "Network Lab",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Saturday",
-              "periods": [
-                "Database Systems (CS303)",
-                "Operating Systems (CS304)",
-                "Software Engineering (CS305)",
-                "LUNCH",
-                "Project Work",
-                "Project Work",
-                "Free",
-                "Free"
-              ]
-            }
+            { "day": "Monday", "periods": ["DBMS - Dr. P. Rao", "Algorithms - Prof. V. Iyer", "OS - Mr. A. Roy", "LUNCH", "DBMS Lab - Lab Instructors", "DBMS Lab - Lab Instructors"] },
+            { "day": "Tuesday", "periods": ["Algorithms - Prof. V. Iyer", "Computer Networks - Ms. K. Gupta", "OS - Mr. A. Roy", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+            { "day": "Wednesday", "periods": ["DBMS - Dr. P. Rao", "OS - Mr. A. Roy", "CN Lab - Lab Instructors", "LUNCH", "CN Lab - Lab Instructors", "Free"] },
+            { "day": "Thursday", "periods": ["Computer Networks - Ms. K. Gupta", "Algorithms - Prof. V. Iyer", "DBMS - Dr. P. Rao", "LUNCH", "Elective I - Faculty", "Free"] },
+            { "day": "Friday", "periods": ["OS - Mr. A. Roy", "DBMS - Dr. P. Rao", "Computer Networks - Ms. K. Gupta", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+            { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
           ]
-        }
+        },
+        "6": { "routine": [] },
+        "7": { "routine": [] },
+        "8": { "routine": [] }
       }
     },
     "IT": {
       "semesters": {
         "1": {
           "routine": [
-            {
-              "day": "Monday",
-              "periods": [
-                "Mathematics-I (MA101)",
-                "Physics-I (PH101)",
-                "Programming (IT101)",
-                "LUNCH",
-                "Chemistry (CH101)",
-                "English (EN101)",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Tuesday",
-              "periods": [
-                "Physics-I (PH101)",
-                "Programming (IT101)",
-                "Mathematics-I (MA101)",
-                "LUNCH",
-                "Chemistry Lab",
-                "Chemistry Lab",
-                "Free",
-                "Free"
-              ]
-            }
+            { "day": "Monday", "periods": ["Maths - Prof. N. Rao", "Physics - Dr. R. Mehta", "Programming - Ms. S. Patel", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+            { "day": "Tuesday", "periods": ["Programming - Ms. S. Patel", "Chemistry - Dr. M. Sharma", "Engineering Graphics - Mr. T. Paul", "LUNCH", "Maths - Prof. N. Rao", "Workshop - Staff"] },
+            { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+            { "day": "Thursday", "periods": ["Chemistry - Dr. M. Sharma", "Maths - Prof. N. Rao", "Programming - Ms. S. Patel", "LUNCH", "Workshop - Staff", "Free"] },
+            { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. M. Sharma", "LUNCH", "Programming - Ms. S. Patel", "Free"] },
+            { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
           ]
-        }
+        },
+        "5": {
+          "routine": [
+            { "day": "Monday", "periods": ["DBMS - Dr. K. Jain", "Algorithms - Prof. V. Iyer", "OS - Ms. R. Shah", "LUNCH", "DBMS Lab - Lab Instructors", "DBMS Lab - Lab Instructors"] },
+            { "day": "Tuesday", "periods": ["Algorithms - Prof. V. Iyer", "Computer Networks - Mr. P. Sinha", "OS - Ms. R. Shah", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+            { "day": "Wednesday", "periods": ["DBMS - Dr. K. Jain", "OS - Ms. R. Shah", "CN Lab - Lab Instructors", "LUNCH", "CN Lab - Lab Instructors", "Free"] },
+            { "day": "Thursday", "periods": ["Computer Networks - Mr. P. Sinha", "Algorithms - Prof. V. Iyer", "DBMS - Dr. K. Jain", "LUNCH", "Elective I - Faculty", "Free"] },
+            { "day": "Friday", "periods": ["OS - Ms. R. Shah", "DBMS - Dr. K. Jain", "Computer Networks - Mr. P. Sinha", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+            { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+          ]
+        },
+        "2": { "routine": [] },
+        "3": { "routine": [] },
+        "4": { "routine": [] },
+        "6": { "routine": [] },
+        "7": { "routine": [] },
+        "8": { "routine": [] }
+      }
+    },
+    "ECE": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Maths - Prof. D. Gupta", "Physics - Dr. S. Bose", "Basic Electronics - Ms. N. Roy", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+          { "day": "Tuesday", "periods": ["Basic Electronics - Ms. N. Roy", "Chemistry - Dr. A. Banerjee", "Workshop - Staff", "LUNCH", "Maths - Prof. D. Gupta", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Dr. A. Banerjee", "Maths - Prof. D. Gupta", "Basic Electronics - Ms. N. Roy", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. A. Banerjee", "LUNCH", "Basic Electronics - Ms. N. Roy", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Signals & Systems - Dr. R. Nair", "EMT - Prof. K. Menon", "Digital Electronics - Mr. A. Das", "LUNCH", "DE Lab - Lab Instructors", "DE Lab - Lab Instructors"] },
+          { "day": "Tuesday", "periods": ["Signals & Systems - Dr. R. Nair", "Communication Systems - Ms. P. Saha", "Digital Electronics - Mr. A. Das", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+          { "day": "Wednesday", "periods": ["Digital Electronics - Mr. A. Das", "EMT - Prof. K. Menon", "Comm Lab - Lab Instructors", "LUNCH", "Comm Lab - Lab Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Communication Systems - Ms. P. Saha", "Signals & Systems - Dr. R. Nair", "EMT - Prof. K. Menon", "LUNCH", "Elective I - Faculty", "Free"] },
+          { "day": "Friday", "periods": ["EMT - Prof. K. Menon", "Digital Electronics - Mr. A. Das", "Communication Systems - Ms. P. Saha", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }, "7": { "routine": [] }, "8": { "routine": [] }
+      }
+    },
+    "EEE": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Maths - Prof. V. Rao", "Physics - Dr. S. Verma", "Basic Electrical - Mr. R. Yadav", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+          { "day": "Tuesday", "periods": ["Basic Electrical - Mr. R. Yadav", "Chemistry - Dr. N. Kumar", "Workshop - Staff", "LUNCH", "Maths - Prof. V. Rao", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Dr. N. Kumar", "Maths - Prof. V. Rao", "Basic Electrical - Mr. R. Yadav", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. N. Kumar", "LUNCH", "Basic Electrical - Mr. R. Yadav", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Power Systems - Dr. A. Mishra", "Control Systems - Prof. P. Nanda", "Machines - Mr. S. Reddy", "LUNCH", "Machines Lab - Lab Instructors", "Machines Lab - Lab Instructors"] },
+          { "day": "Tuesday", "periods": ["Control Systems - Prof. P. Nanda", "Power Electronics - Ms. R. Kaur", "Machines - Mr. S. Reddy", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+          { "day": "Wednesday", "periods": ["Machines - Mr. S. Reddy", "Power Systems - Dr. A. Mishra", "PE Lab - Lab Instructors", "LUNCH", "PE Lab - Lab Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Power Electronics - Ms. R. Kaur", "Control Systems - Prof. P. Nanda", "Power Systems - Dr. A. Mishra", "LUNCH", "Elective I - Faculty", "Free"] },
+          { "day": "Friday", "periods": ["Power Systems - Dr. A. Mishra", "Machines - Mr. S. Reddy", "Power Electronics - Ms. R. Kaur", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }, "7": { "routine": [] }, "8": { "routine": [] }
+      }
+    },
+    "ME": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Maths - Prof. R. Sinha", "Physics - Dr. S. Verma", "Workshop - Staff", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+          { "day": "Tuesday", "periods": ["Engineering Mechanics - Mr. A. Kumar", "Chemistry - Dr. N. Kumar", "Workshop - Staff", "LUNCH", "Maths - Prof. R. Sinha", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Dr. N. Kumar", "Maths - Prof. R. Sinha", "Engineering Mechanics - Mr. A. Kumar", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. N. Kumar", "LUNCH", "Engineering Mechanics - Mr. A. Kumar", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Thermal Engineering - Dr. P. Rao", "Machine Design - Prof. K. Jain", "Manufacturing - Mr. V. Singh", "LUNCH", "Workshop Lab - Instructors", "Workshop Lab - Instructors"] },
+          { "day": "Tuesday", "periods": ["Machine Design - Prof. K. Jain", "Fluid Mechanics - Ms. S. Roy", "Manufacturing - Mr. V. Singh", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+          { "day": "Wednesday", "periods": ["Thermal Engineering - Dr. P. Rao", "Manufacturing - Mr. V. Singh", "FM Lab - Lab Instructors", "LUNCH", "FM Lab - Lab Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Fluid Mechanics - Ms. S. Roy", "Machine Design - Prof. K. Jain", "Thermal Engineering - Dr. P. Rao", "LUNCH", "Elective I - Faculty", "Free"] },
+          { "day": "Friday", "periods": ["Thermal Engineering - Dr. P. Rao", "Manufacturing - Mr. V. Singh", "Fluid Mechanics - Ms. S. Roy", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }, "7": { "routine": [] }, "8": { "routine": [] }
+      }
+    },
+    "CE": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Maths - Prof. P. Yadav", "Physics - Dr. S. Verma", "Basic Civil - Mr. A. Singh", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+          { "day": "Tuesday", "periods": ["Basic Civil - Mr. A. Singh", "Chemistry - Dr. N. Kumar", "Workshop - Staff", "LUNCH", "Maths - Prof. P. Yadav", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Dr. N. Kumar", "Maths - Prof. P. Yadav", "Basic Civil - Mr. A. Singh", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. N. Kumar", "LUNCH", "Basic Civil - Mr. A. Singh", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Structural Analysis - Dr. V. Sharma", "Geotech - Prof. N. Singh", "Surveying - Mr. R. Das", "LUNCH", "Survey Lab - Instructors", "Survey Lab - Instructors"] },
+          { "day": "Tuesday", "periods": ["Geotech - Prof. N. Singh", "Transportation - Ms. K. Roy", "Surveying - Mr. R. Das", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+          { "day": "Wednesday", "periods": ["Surveying - Mr. R. Das", "Structural Analysis - Dr. V. Sharma", "Soil Lab - Instructors", "LUNCH", "Soil Lab - Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Transportation - Ms. K. Roy", "Geotech - Prof. N. Singh", "Structural Analysis - Dr. V. Sharma", "LUNCH", "Elective I - Faculty", "Free"] },
+          { "day": "Friday", "periods": ["Structural Analysis - Dr. V. Sharma", "Surveying - Mr. R. Das", "Transportation - Ms. K. Roy", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }, "7": { "routine": [] }, "8": { "routine": [] }
+      }
+    },
+    "AIML": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Maths - Prof. A. Khan", "Physics - Dr. S. Verma", "Python - Mr. A. Roy", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+          { "day": "Tuesday", "periods": ["Python - Mr. A. Roy", "Chemistry - Dr. N. Kumar", "Engineering Graphics - Mr. T. Paul", "LUNCH", "Maths - Prof. A. Khan", "Workshop - Staff"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Dr. N. Kumar", "Maths - Prof. A. Khan", "Python - Mr. A. Roy", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. N. Kumar", "LUNCH", "Python - Mr. A. Roy", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["ML - Dr. P. Rao", "DAA - Prof. V. Iyer", "OS - Mr. A. Roy", "LUNCH", "ML Lab - Lab Instructors", "ML Lab - Lab Instructors"] },
+          { "day": "Tuesday", "periods": ["DAA - Prof. V. Iyer", "Computer Networks - Ms. K. Gupta", "OS - Mr. A. Roy", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+          { "day": "Wednesday", "periods": ["ML - Dr. P. Rao", "OS - Mr. A. Roy", "CN Lab - Lab Instructors", "LUNCH", "CN Lab - Lab Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Computer Networks - Ms. K. Gupta", "DAA - Prof. V. Iyer", "ML - Dr. P. Rao", "LUNCH", "Elective I - Faculty", "Free"] },
+          { "day": "Friday", "periods": ["OS - Mr. A. Roy", "ML - Dr. P. Rao", "Computer Networks - Ms. K. Gupta", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }, "7": { "routine": [] }, "8": { "routine": [] }
+      }
+    },
+    "DS": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Maths - Prof. A. Khan", "Physics - Dr. S. Verma", "Programming - Mr. R. Singh", "LUNCH", "English - Ms. P. Das", "Engineering Graphics - Mr. T. Paul"] },
+          { "day": "Tuesday", "periods": ["Programming - Mr. R. Singh", "Chemistry - Dr. N. Kumar", "Engineering Graphics - Mr. T. Paul", "LUNCH", "Maths - Prof. A. Khan", "Workshop - Staff"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English - Ms. P. Das", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Dr. N. Kumar", "Maths - Prof. A. Khan", "Programming - Mr. R. Singh", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Engineering Graphics - Mr. T. Paul", "English - Ms. P. Das", "Chemistry - Dr. N. Kumar", "LUNCH", "Programming - Mr. R. Singh", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Maths Tutorial - TA", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Data Mining - Dr. P. Rao", "Algorithms - Prof. V. Iyer", "OS - Mr. A. Roy", "LUNCH", "DM Lab - Lab Instructors", "DM Lab - Lab Instructors"] },
+          { "day": "Tuesday", "periods": ["Algorithms - Prof. V. Iyer", "Computer Networks - Ms. K. Gupta", "OS - Mr. A. Roy", "LUNCH", "Elective I - Faculty", "Project - Guide"] },
+          { "day": "Wednesday", "periods": ["Data Mining - Dr. P. Rao", "OS - Mr. A. Roy", "CN Lab - Lab Instructors", "LUNCH", "CN Lab - Lab Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Computer Networks - Ms. K. Gupta", "Algorithms - Prof. V. Iyer", "Data Mining - Dr. P. Rao", "LUNCH", "Elective I - Faculty", "Free"] },
+          { "day": "Friday", "periods": ["OS - Mr. A. Roy", "Data Mining - Dr. P. Rao", "Computer Networks - Ms. K. Gupta", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }, "7": { "routine": [] }, "8": { "routine": [] }
       }
     }
   },
@@ -208,34 +192,112 @@
       "semesters": {
         "1": {
           "routine": [
-            {
-              "day": "Monday",
-              "periods": [
-                "Applied Math (MA101)",
-                "Physics (PH101)",
-                "Workshop Practice",
-                "LUNCH",
-                "English (EN101)",
-                "Chemistry (CH101)",
-                "Free",
-                "Free"
-              ]
-            },
-            {
-              "day": "Tuesday",
-              "periods": [
-                "Chemistry (CH101)",
-                "Applied Math (MA101)",
-                "Physics (PH101)",
-                "LUNCH",
-                "Workshop Lab",
-                "Workshop Lab",
-                "Free",
-                "Free"
-              ]
-            }
+            { "day": "Monday", "periods": ["Applied Maths - Mr. S. Alam", "Physics - Ms. R. Jha", "Basics of C - Mr. M. Ali", "LUNCH", "Workshop - Staff", "Free"] },
+            { "day": "Tuesday", "periods": ["Basics of C - Mr. M. Ali", "Chemistry - Ms. P. Kaur", "Drawing - Mr. D. Singh", "LUNCH", "Applied Maths - Mr. S. Alam", "Free"] },
+            { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+            { "day": "Thursday", "periods": ["Chemistry - Ms. P. Kaur", "Applied Maths - Mr. S. Alam", "Basics of C - Mr. M. Ali", "LUNCH", "Workshop - Staff", "Free"] },
+            { "day": "Friday", "periods": ["Drawing - Mr. D. Singh", "English Comm. - Ms. J. Khan", "Chemistry - Ms. P. Kaur", "LUNCH", "Basics of C - Mr. M. Ali", "Free"] },
+            { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Soft Skills - Trainer", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
           ]
-        }
+        },
+        "5": {
+          "routine": [
+            { "day": "Monday", "periods": ["Web Tech - Mr. A. Prasad", "Java - Mr. R. Kumar", "DBMS - Ms. S. Nair", "LUNCH", "Java Lab - Lab Instructors", "Java Lab - Lab Instructors"] },
+            { "day": "Tuesday", "periods": ["DBMS - Ms. S. Nair", "Computer Networks - Mr. P. Sharma", "Java - Mr. R. Kumar", "LUNCH", "Minor Project - Guide", "Free"] },
+            { "day": "Wednesday", "periods": ["Web Tech - Mr. A. Prasad", "DBMS - Ms. S. Nair", "CN Lab - Lab Instructors", "LUNCH", "CN Lab - Lab Instructors", "Free"] },
+            { "day": "Thursday", "periods": ["Computer Networks - Mr. P. Sharma", "Java - Mr. R. Kumar", "Web Tech - Mr. A. Prasad", "LUNCH", "Minor Project - Guide", "Free"] },
+            { "day": "Friday", "periods": ["Java - Mr. R. Kumar", "Web Tech - Mr. A. Prasad", "Computer Networks - Mr. P. Sharma", "LUNCH", "DBMS - Ms. S. Nair", "Free"] },
+            { "day": "Saturday", "periods": ["Seminar - Dept.", "Placement Prep - TPO", "Free", "LUNCH", "Mentor Meet - Dept.", "Free"] }
+          ]
+        },
+        "2": { "routine": [] },
+        "3": { "routine": [] },
+        "4": { "routine": [] },
+        "6": { "routine": [] }
+      }
+    },
+    "IT": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Applied Maths - Mr. N. Rao", "Physics - Ms. R. Jha", "Basics of C - Ms. S. Patel", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Tuesday", "periods": ["Basics of C - Ms. S. Patel", "Chemistry - Ms. P. Kaur", "Drawing - Mr. D. Singh", "LUNCH", "Applied Maths - Mr. N. Rao", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Ms. P. Kaur", "Applied Maths - Mr. N. Rao", "Basics of C - Ms. S. Patel", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Drawing - Mr. D. Singh", "English Comm. - Ms. J. Khan", "Chemistry - Ms. P. Kaur", "LUNCH", "Basics of C - Ms. S. Patel", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Soft Skills - Trainer", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Web Tech - Mr. A. Prasad", "Java - Mr. R. Kumar", "DBMS - Ms. S. Nair", "LUNCH", "Java Lab - Lab Instructors", "Java Lab - Lab Instructors"] },
+          { "day": "Tuesday", "periods": ["DBMS - Ms. S. Nair", "Computer Networks - Mr. P. Sharma", "Java - Mr. R. Kumar", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Wednesday", "periods": ["Web Tech - Mr. A. Prasad", "DBMS - Ms. S. Nair", "CN Lab - Lab Instructors", "LUNCH", "CN Lab - Lab Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Computer Networks - Mr. P. Sharma", "Java - Mr. R. Kumar", "Web Tech - Mr. A. Prasad", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Friday", "periods": ["Java - Mr. R. Kumar", "Web Tech - Mr. A. Prasad", "Computer Networks - Mr. P. Sharma", "LUNCH", "DBMS - Ms. S. Nair", "Free"] },
+          { "day": "Saturday", "periods": ["Seminar - Dept.", "Placement Prep - TPO", "Free", "LUNCH", "Mentor Meet - Dept.", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }
+      }
+    },
+    "ME": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Applied Maths - Mr. R. Sinha", "Physics - Ms. R. Jha", "Workshop - Staff", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+          { "day": "Tuesday", "periods": ["Engineering Mechanics - Mr. A. Kumar", "Chemistry - Ms. P. Kaur", "Workshop - Staff", "LUNCH", "Applied Maths - Mr. R. Sinha", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Ms. P. Kaur", "Applied Maths - Mr. R. Sinha", "Engineering Mechanics - Mr. A. Kumar", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Drawing - Mr. D. Singh", "English Comm. - Ms. J. Khan", "Chemistry - Ms. P. Kaur", "LUNCH", "Engineering Mechanics - Mr. A. Kumar", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Soft Skills - Trainer", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Thermal - Dr. P. Rao", "Machine Design - Prof. K. Jain", "Manufacturing - Mr. V. Singh", "LUNCH", "Workshop Lab - Instructors", "Workshop Lab - Instructors"] },
+          { "day": "Tuesday", "periods": ["Machine Design - Prof. K. Jain", "Fluid Mechanics - Ms. S. Roy", "Manufacturing - Mr. V. Singh", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Wednesday", "periods": ["Thermal - Dr. P. Rao", "Manufacturing - Mr. V. Singh", "FM Lab - Lab Instructors", "LUNCH", "FM Lab - Lab Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Fluid Mechanics - Ms. S. Roy", "Machine Design - Prof. K. Jain", "Thermal - Dr. P. Rao", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Friday", "periods": ["Thermal - Dr. P. Rao", "Manufacturing - Mr. V. Singh", "Fluid Mechanics - Ms. S. Roy", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }
+      }
+    },
+    "CE": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Applied Maths - Mr. P. Yadav", "Physics - Ms. R. Jha", "Basic Civil - Mr. A. Singh", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+          { "day": "Tuesday", "periods": ["Basic Civil - Mr. A. Singh", "Chemistry - Ms. P. Kaur", "Workshop - Staff", "LUNCH", "Applied Maths - Mr. P. Yadav", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Ms. P. Kaur", "Applied Maths - Mr. P. Yadav", "Basic Civil - Mr. A. Singh", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Drawing - Mr. D. Singh", "English Comm. - Ms. J. Khan", "Chemistry - Ms. P. Kaur", "LUNCH", "Basic Civil - Mr. A. Singh", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Soft Skills - Trainer", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Structural - Dr. V. Sharma", "Geotech - Prof. N. Singh", "Surveying - Mr. R. Das", "LUNCH", "Survey Lab - Instructors", "Survey Lab - Instructors"] },
+          { "day": "Tuesday", "periods": ["Geotech - Prof. N. Singh", "Transportation - Ms. K. Roy", "Surveying - Mr. R. Das", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Wednesday", "periods": ["Surveying - Mr. R. Das", "Structural - Dr. V. Sharma", "Soil Lab - Instructors", "LUNCH", "Soil Lab - Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Transportation - Ms. K. Roy", "Geotech - Prof. N. Singh", "Structural - Dr. V. Sharma", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Friday", "periods": ["Structural - Dr. V. Sharma", "Surveying - Mr. R. Das", "Transportation - Ms. K. Roy", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }
+      }
+    },
+    "EEE": {
+      "semesters": {
+        "1": { "routine": [
+          { "day": "Monday", "periods": ["Applied Maths - Mr. V. Rao", "Physics - Ms. R. Jha", "Basic Electrical - Mr. R. Yadav", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+          { "day": "Tuesday", "periods": ["Basic Electrical - Mr. R. Yadav", "Chemistry - Ms. P. Kaur", "Workshop - Staff", "LUNCH", "Applied Maths - Mr. V. Rao", "Free"] },
+          { "day": "Wednesday", "periods": ["Physics Lab - Lab Instructors", "Physics Lab - Lab Instructors", "Free", "LUNCH", "English Comm. - Ms. J. Khan", "Free"] },
+          { "day": "Thursday", "periods": ["Chemistry - Ms. P. Kaur", "Applied Maths - Mr. V. Rao", "Basic Electrical - Mr. R. Yadav", "LUNCH", "Workshop - Staff", "Free"] },
+          { "day": "Friday", "periods": ["Drawing - Mr. D. Singh", "English Comm. - Ms. J. Khan", "Chemistry - Ms. P. Kaur", "LUNCH", "Basic Electrical - Mr. R. Yadav", "Free"] },
+          { "day": "Saturday", "periods": ["Mentor Meet - Dept.", "Soft Skills - Trainer", "Free", "LUNCH", "Seminar - Dept.", "Free"] }
+        ] },
+        "5": { "routine": [
+          { "day": "Monday", "periods": ["Power Systems - Dr. A. Mishra", "Control - Prof. P. Nanda", "Machines - Mr. S. Reddy", "LUNCH", "Machines Lab - Instructors", "Machines Lab - Instructors"] },
+          { "day": "Tuesday", "periods": ["Control - Prof. P. Nanda", "Power Electronics - Ms. R. Kaur", "Machines - Mr. S. Reddy", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Wednesday", "periods": ["Machines - Mr. S. Reddy", "Power Systems - Dr. A. Mishra", "PE Lab - Instructors", "LUNCH", "PE Lab - Instructors", "Free"] },
+          { "day": "Thursday", "periods": ["Power Electronics - Ms. R. Kaur", "Control - Prof. P. Nanda", "Power Systems - Dr. A. Mishra", "LUNCH", "Minor Project - Guide", "Free"] },
+          { "day": "Friday", "periods": ["Power Systems - Dr. A. Mishra", "Machines - Mr. S. Reddy", "Power Electronics - Ms. R. Kaur", "LUNCH", "Seminar - Dept.", "Mentor Meet - Dept."] },
+          { "day": "Saturday", "periods": ["Placement Prep - TPO", "Aptitude - Trainer", "Free", "LUNCH", "Soft Skills - Trainer", "Free"] }
+        ] },
+        "2": { "routine": [] }, "3": { "routine": [] }, "4": { "routine": [] }, "6": { "routine": [] }
       }
     }
   }

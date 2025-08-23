@@ -88,16 +88,16 @@ export default function HomePage() {
       {/* Header */}
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-md">
         <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-4">
               <img 
                 src={macetLogo} 
                 alt="MACET Logo" 
-                className="h-12 w-12 rounded-full object-cover"
+                className="h-10 w-10 rounded-full object-cover"
               />
-              <div className="hidden md:block">
-                <h1 className="text-xl font-bold text-primary">MACET</h1>
-                <p className="text-sm text-muted-foreground">Student Portal</p>
+              <div>
+                <h1 className="text-lg md:text-xl font-bold text-primary">MACET</h1>
+                <p className="text-xs md:text-sm text-muted-foreground">Student Portal</p>
               </div>
             </div>
             
@@ -109,32 +109,32 @@ export default function HomePage() {
         </div>
       </header>
 
-      <main className="container mx-auto px-4 py-8">
+      <main className="container mx-auto px-4 py-6">
         {/* Hero Section */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="text-center mb-12"
+          className="text-center mb-8 md:mb-12"
         >
-          <div className="flex items-center justify-center gap-3 mb-6">
+          <div className="flex flex-col items-center justify-center gap-4 mb-6">
             <img 
               src={macetLogo} 
               alt="MACET Logo" 
-              className="h-20 w-20 rounded-full object-cover"
+              className="h-16 w-16 md:h-20 md:w-20 rounded-full object-cover"
             />
-            <div className="text-left">
-              <h1 className="text-3xl md:text-4xl font-bold text-primary">
+            <div className="text-center">
+              <h1 className="text-2xl md:text-3xl font-bold text-primary">
                 MAULANA AZAD COLLEGE
               </h1>
-              <h2 className="text-2xl md:text-3xl font-semibold text-foreground">
+              <h2 className="text-xl md:text-2xl font-semibold text-foreground">
                 OF ENGINEERING & TECHNOLOGY
               </h2>
-              <p className="text-lg text-muted-foreground mt-1">Neora, Patna</p>
+              <p className="text-base md:text-lg text-muted-foreground mt-1">Neora, Patna</p>
             </div>
           </div>
           
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
+          <p className="text-base md:text-xl text-muted-foreground max-w-2xl mx-auto mb-6 md:mb-8">
             Your one-stop destination for academic schedules, routines, and updates.
             Select your course details to view your personalized timetable.
           </p>
@@ -147,22 +147,22 @@ export default function HomePage() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="max-w-4xl mx-auto"
         >
-          <Card className="p-6 md:p-8">
-            <CardHeader className="text-center pb-6">
-              <CardTitle className="text-2xl">Select Your Course Details</CardTitle>
+          <Card className="p-4 md:p-6 lg:p-8">
+            <CardHeader className="text-center pb-4 md:pb-6">
+              <CardTitle className="text-xl md:text-2xl">Select Your Course Details</CardTitle>
               <CardDescription>
                 Choose your course, branch, and semester to access your routine
               </CardDescription>
             </CardHeader>
             
-            <CardContent className="space-y-6">
+            <CardContent className="space-y-4 md:space-y-6">
               {savedSelection && (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
                   className="p-4 bg-accent/50 rounded-lg border border-accent"
                 >
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
                       <p className="font-medium">Previously selected:</p>
                       <p className="text-sm text-muted-foreground">
@@ -170,14 +170,14 @@ export default function HomePage() {
                         {savedSelection.section && ` • Section ${savedSelection.section}`}
                       </p>
                     </div>
-                    <Button variant="outline" onClick={useSavedChoice}>
+                    <Button variant="outline" size="sm" onClick={useSavedChoice} className="whitespace-nowrap">
                       Use Saved
                     </Button>
                   </div>
                 </motion.div>
               )}
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
                 {/* Course Selection */}
                 <div className="space-y-2">
                   <label className="text-sm font-medium">Course</label>
@@ -272,7 +272,7 @@ export default function HomePage() {
               <Button 
                 onClick={viewRoutine}
                 disabled={!isSelectionComplete}
-                className="w-full md:w-auto md:ml-auto md:flex"
+                className="w-full md:w-auto md:ml-auto"
                 size="lg"
               >
                 View Routine
@@ -287,33 +287,33 @@ export default function HomePage() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.4 }}
-          className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto"
+          className="mt-8 md:mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 max-w-4xl mx-auto"
         >
           <Card className="text-center">
-            <CardContent className="p-6">
-              <GraduationCap className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h3 className="text-lg font-semibold mb-2">Academic Excellence</h3>
-              <p className="text-muted-foreground text-sm">
+            <CardContent className="p-4 md:p-6">
+              <GraduationCap className="h-8 w-8 md:h-12 md:w-12 text-primary mx-auto mb-3 md:mb-4" />
+              <h3 className="text-base md:text-lg font-semibold mb-1 md:mb-2">Academic Excellence</h3>
+              <p className="text-muted-foreground text-xs md:text-sm">
                 Quality education in engineering and technology
               </p>
             </CardContent>
           </Card>
 
           <Card className="text-center">
-            <CardContent className="p-6">
-              <BookOpen className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h3 className="text-lg font-semibold mb-2">Comprehensive Curriculum</h3>
-              <p className="text-muted-foreground text-sm">
+            <CardContent className="p-4 md:p-6">
+              <BookOpen className="h-8 w-8 md:h-12 md:w-12 text-primary mx-auto mb-3 md:mb-4" />
+              <h3 className="text-base md:text-lg font-semibold mb-1 md:mb-2">Comprehensive Curriculum</h3>
+              <p className="text-muted-foreground text-xs md:text-sm">
                 Industry-aligned courses across multiple disciplines
               </p>
             </CardContent>
           </Card>
 
           <Card className="text-center">
-            <CardContent className="p-6">
-              <Users className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h3 className="text-lg font-semibold mb-2">Expert Faculty</h3>
-              <p className="text-muted-foreground text-sm">
+            <CardContent className="p-4 md:p-6">
+              <Users className="h-8 w-8 md:h-12 md:w-12 text-primary mx-auto mb-3 md:mb-4" />
+              <h3 className="text-base md:text-lg font-semibold mb-1 md:mb-2">Expert Faculty</h3>
+              <p className="text-muted-foreground text-xs md:text-sm">
                 Experienced professors guiding your academic journey
               </p>
             </CardContent>
