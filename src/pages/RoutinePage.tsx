@@ -2,7 +2,7 @@ import { useState, useEffect } from "react"
 import { motion } from "framer-motion"
 import { ArrowLeft, Download, Share2, Filter, Grid3X3, List, Calendar, Clock } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Badge } from "@/components/ui/badge"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
@@ -25,6 +25,7 @@ import {
   AlertDialogTitle,
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog"
+import { AnimatePresence } from "framer-motion"
 
 interface RoutineEntry {
   day: string
@@ -278,16 +279,17 @@ export default function RoutinePage() {
     }
   }
 
+  // Filter routine based on selected day
   const filteredRoutine = selectedDay === "all" 
     ? routine 
-    : routine.filter(entry => entry.day === selectedDay)
+    : routine.filter(entry => entry.day.toLowerCase() === selectedDay.toLowerCase())
 
   if (!params) {
     return <div>Loading...</div>
   }
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-gradient-to-br from-background to-primary/5">
       {/* Header */}
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-md">
         <div className="container mx-auto px-4 py-4">
